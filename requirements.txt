@@ -1,0 +1,38 @@
+# Core PDF Processing
+PyMuPDF>=1.23.0
+pdfplumber>=0.10.0
+
+# NLP & Text Processing
+transformers>=4.36.0
+simpletransformers>=0.64.3
+torch>=2.1.0
+spacy>=3.7.0
+nltk>=3.8.1
+
+# Data Extraction
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+tabula-py>=2.8.0
+camelot-py[cv]>=0.11.0
+
+# Image Processing & Classification
+Pillow>=10.0.0
+torchvision>=0.16.0
+opencv-python>=4.8.0
+
+# OpenAI GPT Integration
+openai>=1.6.0
+
+# Database
+sqlalchemy>=2.0.0
+pandas>=2.1.0
+
+# Web Dashboard
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+tqdm>=4.66.0
+loguru>=0.7.0
+jsonschema>=4.20.0
